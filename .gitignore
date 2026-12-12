@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+session.txt
+cookies.txt
+*.pem
+*.i64
+*.log
